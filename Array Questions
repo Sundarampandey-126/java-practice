@@ -1,0 +1,212 @@
+// 1D array example :-
+
+public class day20 {
+// public static void main(String[] args) {
+//     int arr[]={23,44,55,66,77,88,66,77,88};
+//     int count=0;
+//     int count1=0;
+//     for(int i=0;i<arr.length;i++){
+//         if(arr[i]==66){
+//             count+=1;
+//         }
+//         if(arr[i]==77){
+//             count1+=1;
+//         }
+//     }
+//     System.out.println(count);
+//     System.out.println(count1);
+// }
+
+    
+// }
+
+
+// 1D Array Questions :-
+
+
+// Q.Create an integer array of 5 elements and print all elements.
+
+// public class day21 {
+//     public static void main(String[] args) {
+
+//         int arr[] = {10, 20, 30, 40, 50};
+
+//         for(int i = 0; i < 5; i++) {
+//             System.out.println(arr[i]);
+//         }
+//     }
+// }
+
+
+
+
+// Find Sum of Array Elements ?
+
+// public class day21{
+//     public static void main(String[] args) {
+
+//         int arr[] = {10, 20, 30, 40, 50};
+
+//         int sum = 0;
+
+//         for(int i = 0; i < 5; i++) {
+//             sum = sum + arr[i];
+//         }
+
+//         System.out.println("Sum = " + sum);
+//     }
+// }
+
+
+
+
+// Input 5 numbers and calculate their sum.
+
+// import java.util.Scanner;
+
+// public class day21 {
+//     public static void main(String[] args) {
+
+//         Scanner sc = new Scanner(System.in);
+
+//         int arr[] = new int[5];
+//         int sum = 0;
+
+//         for(int i = 0; i < 5; i++) {
+//             arr[i] = sc.nextInt();
+//             sum = sum + arr[i];
+//         }
+//         sc.close();
+//         System.out.println("Sum = " + sum);
+//     }
+// }
+
+
+
+
+
+// Input 5 numbers and search for a particular number entered by the user.
+
+// import java.util.Scanner;
+
+// public class day21 {
+//     public static void main(String[] args) {
+
+//         Scanner sc = new Scanner(System.in);
+
+//         int arr[] = new int[5];
+
+//         for(int i = 0; i < 5; i++) {
+//             arr[i] = sc.nextInt();
+//         }
+
+//         System.out.print("Enter number to search: ");
+//         int search = sc.nextInt();
+
+//         boolean found = false;
+
+//         for(int i = 0; i < 5; i++) {
+
+//             if(arr[i] == search) {
+//                 found = true;
+//                 break;
+//             }
+//         }
+
+//         if(found) {
+//             System.out.println("Element Found");
+//         }
+//         else {
+//             System.out.println("Element Not Found");
+//         }
+//         sc.close();
+//     }
+// }
+
+
+
+
+// Create two arrays and copy all elements of the first array into the second array.
+
+// public class day21{
+//     public static void main(String[] args) {
+
+//         int arr1[] = {10, 20, 30, 40, 50};
+
+//         int arr2[] = new int[5];
+
+//         for(int i = 0; i < 5; i++) {
+//             arr2[i] = arr1[i];
+//         }
+
+//         System.out.println("Second array elements are: ");
+
+//         for(int i = 0; i < 5; i++) {
+//             System.out.println(arr2[i]);
+//         }
+//     }
+// }
+
+
+
+// Input 5 Elements and Print Them in Reverse Order
+
+// import java.util.Scanner;
+
+// class Main {
+//     public static void main(String[] args) {
+
+//         Scanner sc = new Scanner(System.in);
+
+//         int arr[] = new int[5];
+
+//         System.out.println("Enter 5 numbers:");
+
+//         for (int i = 0; i < arr.length; i++) {
+//             arr[i] = sc.nextInt();
+//         }
+
+//         System.out.println("Reverse Order:");
+
+//         for (int i = arr.length - 1; i >= 0; i--) {
+//             System.out.println(arr[i]);
+//         }
+
+//         sc.close();
+//     }
+// }
+
+
+
+
+// Input 5 Numbers and Find the Largest Element
+
+// import java.util.Scanner;
+
+// class Main {
+//     public static void main(String[] args) {
+
+//         Scanner sc = new Scanner(System.in);
+
+//         int arr[] = new int[5];
+
+//         System.out.println("Enter 5 numbers:");
+
+//         for (int i = 0; i < arr.length; i++) {
+//             arr[i] = sc.nextInt();
+//         }
+
+//         int max = arr[0];
+
+//         for (int i = 1; i < arr.length; i++) {
+
+//             if (arr[i] > max) {
+//                 max = arr[i];
+//             }
+//         }
+
+//         System.out.println("Largest Element = " + max);
+
+//         sc.close();
+//     }
+// }
